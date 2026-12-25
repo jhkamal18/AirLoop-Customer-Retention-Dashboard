@@ -1,3 +1,9 @@
+## 🎥 Project Demo
+
+Watch my first Data Analytics Dashboard project:
+
+[▶️ Watch on YouTube](https://youtu.be/oPJA4AijWxA)
+
 # AirLoop Customer Retention & KPI Dashboard
 
 ## Project Overview
