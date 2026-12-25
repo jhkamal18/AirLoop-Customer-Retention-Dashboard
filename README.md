@@ -26,3 +26,5 @@ An interactive Business KPI Dashboard created using Tableau Public to analyze cu
 
 ## Project Objective
 To understand customer churn patterns and identify areas where customer retention strategies can be improved.
+
+Tableau Packaged Workbook: AirLoop_Customer_Retention_KPI_Dashboard.twbx
